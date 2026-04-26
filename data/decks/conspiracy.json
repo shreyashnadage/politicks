@@ -1,0 +1,23 @@
+[
+    {
+        "id": "cons_01",
+        "name": "Block!",
+        "description": "Negate the effect of a recently played Conspiracy card.",
+        "cost_amount": 4,
+        "ability_type": "Block"
+    },
+    {
+        "id": "cons_02",
+        "name": "Reverse!",
+        "description": "The current turn order is reversed.",
+        "cost_amount": 4,
+        "ability_type": "Reverse"
+    },
+    {
+        "id": "cons_03",
+        "name": "Tax Hike",
+        "description": "Every player with more than 8 resources must discard 3.",
+        "cost_amount": 5,
+        "ability_type": "Disrupt"
+    }
+]

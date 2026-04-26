@@ -1,0 +1,26 @@
+[
+    {
+        "id": "vb_01",
+        "yield_voters": 3,
+        "cost": [{"type": "Funds", "amount": 2}, {"type": "Media", "amount": 1}],
+        "marked_resource": "Funds"
+    },
+    {
+        "id": "vb_02",
+        "yield_voters": 2,
+        "cost": [{"type": "Clout", "amount": 1}, {"type": "Trust", "amount": 1}],
+        "marked_resource": null
+    },
+    {
+        "id": "vb_03",
+        "yield_voters": 1,
+        "cost": [{"type": "Funds", "amount": 1}],
+        "marked_resource": "Funds"
+    },
+    {
+        "id": "vb_04",
+        "yield_voters": 3,
+        "cost": [{"type": "Clout", "amount": 2}, {"type": "Media", "amount": 1}],
+        "marked_resource": "Clout"
+    }
+]

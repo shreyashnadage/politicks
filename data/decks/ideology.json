@@ -1,0 +1,44 @@
+[
+    {
+        "id": "ideo_01",
+        "question": "Should healthcare be privatized?",
+        "option_a": {
+            "text": "Yes, competition breeds efficiency.",
+            "resources": [{"type": "Funds", "amount": 2}, {"type": "Trust", "amount": 1}],
+            "ideology": "Capitalist"
+        },
+        "option_b": {
+            "text": "No, it is a basic human right.",
+            "resources": [{"type": "Trust", "amount": 2}, {"type": "Media", "amount": 1}],
+            "ideology": "Idealist"
+        }
+    },
+    {
+        "id": "ideo_02",
+        "question": "Establish a mandatory national digital identity?",
+        "option_a": {
+            "text": "Yes, for security and streamlined services.",
+            "resources": [{"type": "Clout", "amount": 2}, {"type": "Funds", "amount": 1}],
+            "ideology": "Supremo"
+        },
+        "option_b": {
+            "text": "No, it is an invasion of privacy.",
+            "resources": [{"type": "Media", "amount": 2}, {"type": "Trust", "amount": 1}],
+            "ideology": "Showman"
+        }
+    },
+    {
+        "id": "ideo_03",
+        "question": "Incentivize high-density urban development?",
+        "option_a": {
+            "text": "Yes, to lower carbon footprints.",
+            "resources": [{"type": "Trust", "amount": 2}, {"type": "Clout", "amount": 1}],
+            "ideology": "Idealist"
+        },
+        "option_b": {
+            "text": "No, preserve the character of suburbs.",
+            "resources": [{"type": "Media", "amount": 2}, {"type": "Funds", "amount": 1}],
+            "ideology": "Showman"
+        }
+    }
+]

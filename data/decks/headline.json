@@ -1,0 +1,20 @@
+[
+    {
+        "id": "head_01",
+        "title": "Stock Market Crash",
+        "text": "All Capitalist players lose 2 Funds.",
+        "is_positive": false
+    },
+    {
+        "id": "head_02",
+        "title": "Viral Scandal",
+        "text": "The Showman with the most media cards loses 3 Media.",
+        "is_positive": false
+    },
+    {
+        "id": "head_03",
+        "title": "Economic Boom",
+        "text": "Every player receives 1 resource of their choice.",
+        "is_positive": true
+    }
+]
